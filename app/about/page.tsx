@@ -26,9 +26,7 @@ export default function AboutPage() {
         <h2 className="font-display text-2xl font-bold text-brand-navy">Meet our agents</h2>
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
-            { n: 'Olivia Kila', r: 'Director — Sales', p: '+675 7123 4567' },
-            { n: 'Marcus Omaro', r: 'Senior Sales Agent', p: '+675 7221 1099' },
-            { n: 'Priya Natera', r: 'Head of Property Management', p: '+675 7332 2211' },
+            { n: 'Nama Lawrence', r: 'Director', p: '+675 81535395' },
           ].map((a) => (
             <div key={a.n} className="bg-white rounded border border-gray-100 p-5 flex gap-4 items-center">
               <div className="w-14 h-14 rounded-full bg-brand-navy text-white font-bold flex items-center justify-center">

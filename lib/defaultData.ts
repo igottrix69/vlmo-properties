@@ -5,10 +5,10 @@ const img = (id: string, w = 1200, h = 800) =>
 
 export const defaultData: SiteData = {
   pin: '0101',
-  contactPhone: '+675 7000 0000',
-  contactEmail: 'hello@vlmoproperties.com.pg',
+  contactPhone: '+675 81535395',
+  contactEmail: 'vlmo.props@gmail.com',
   contactAddress: 'Level 3, Harbour City, Port Moresby, NCD, Papua New Guinea',
-  version: 2,
+  version: 3,
   hero: [
     {
       id: 'h1',
